@@ -28,8 +28,18 @@
 </tr>
 </table>
 
+<table align="center">
+  <tr border="none">
+    <td width="80%" align="left">
 
-   
+<div align="center">
+
+<img width="80%" src="https://streak-stats.demolab.com?user=kenuladulneth&theme=transparent&hide_border=true&background=050816&ring=00E5FF&fire=8A2BE2&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+
+</div>
+     
+</tr>
+</table>
 <h3 align="center">Connect with me:</h3>
 <p align="center">
 <a href="https://fb.com/kenula dulneth" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="kenula dulneth" height="30" width="40" /></a>
