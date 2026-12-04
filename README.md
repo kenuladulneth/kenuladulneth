@@ -4,8 +4,17 @@
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=ROBOT&size=25&color=39FF14&background=000000&center=true&vCenter=true&width=490&lines=%3E+Welcome+to+my+GitHub+profile...!)
 
 </div>
+<h3 align="center">
+💻 Undergraduate Fullstack Software Engineer | Aspiring Software Developer | Technology Enthusiast
+</h3>
+Passionate about designing, developing, and implementing innovative software solutions. Focused on building scalable, responsive, user-friendly web applications and exploring modern technologies to solve real-world problems.
 
-<h3 align="center">A passionate frontend developer and Backend developer and software Engineer student from Sri Lanka</h3>
+Specializing in Fullstack Web Development, Software Engineering, Database Management, and UI/UX Design.
+
+Continuously expanding technical knowledge, improving problem-solving abilities, and transforming creative ideas into practical digital solutions.
+
+📍 Sri Lanka | 🚀 Always Learning, Building & Innovating.
+
 <table align="center">
   <tr border="none">
     <td width="50%" align="left">
