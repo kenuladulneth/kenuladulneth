@@ -21,7 +21,7 @@ Continuously expanding technical knowledge, improving problem-solving abilities,
       
 - 🌱 I’m currently learning **Java,Python,C#**
 
-- 👨‍💻 All of my projects are available at [https://kenuladulnethprotfolio.page.gd/]
+- 👨‍💻 All of my projects are available at [https://kenuladulneth.github.io/Portfolio-website/]
 
 - 💬 Ask me about **JAVA,PYTHON,HTML,CSS,PHP,JS**
 
