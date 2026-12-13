@@ -1,9 +1,13 @@
-<h1 align="center">Hi 👋, I'm Kenula Dulneth</h1>
+ 
+
 <div align="center">
-  
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=ROBOT&size=25&color=39FF14&background=000000&center=true&vCenter=true&width=490&lines=%3E+Welcome+to+my+GitHub+profile...!)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:003B73,100:00E5FF&height=220&section=header&text=Hi%20%F0%9F%91%8B%2C%20I%27m%20Kenula%20Dulneth&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=UNDERGRADUATE%20FULLSTACK%20SOFTWARE%20ENGINEER&descAlignY=55&descSize=16"/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=23&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Fullstack+Software+Engineer;Web+Application+Developer;Java+%26+PHP+Developer;UI%2FUX+Designer;Turning+Ideas+Into+Digital+Reality."/>
 
 </div>
+
 <h3 align="center">
 💻 Undergraduate Fullstack Software Engineer | Aspiring Software Developer | Technology Enthusiast
 </h3>
