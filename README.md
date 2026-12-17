@@ -122,13 +122,7 @@ Focused on building scalable, responsive, user-friendly web applications and exp
 
 <img width="75%" src="https://streak-stats.demolab.com?user=kenuladulneth&theme=transparent&hide_border=true&background=050816&ring=00E5FF&fire=8A2BE2&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
 
-<br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=kenuladulneth&bg_color=050816&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&area_color=003B73&hide_border=true&custom_title=Contribution%20Activity%20Graph" alt="Contribution activity graph" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=kenuladulneth&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" alt="GitHub trophies" />
 
 </div>
 
@@ -149,3 +143,5 @@ Focused on building scalable, responsive, user-friendly web applications and exp
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:003B73,100:050816&height=100&section=footer" alt="footer" />
 
 </div>
+
+
