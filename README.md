@@ -53,52 +53,53 @@ Focused on building scalable, responsive, user-friendly web applications and exp
 
 ---
 
+ 
 <h2 align="center">🛠️ Languages and Tools</h2>
-
+ 
 <h3 align="center">🧠 Programming Languages</h3>
 <p align="center">
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Java-Light.svg" alt="Java" title="Java" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Python-Light.svg" alt="Python" title="Python" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/CPP.svg" alt="C++" title="C++" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/PHP-Dark.svg" alt="PHP" title="PHP" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/JavaScript.svg" alt="JavaScript" title="JavaScript" width="45" height="45"/></a>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Java-Light.svg" alt="Java" title="Java" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Python-Light.svg" alt="Python" title="Python" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/CPP.svg" alt="C++" title="C++" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/PHP-Dark.svg" alt="PHP" title="PHP" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/JavaScript.svg" alt="JavaScript" title="JavaScript" width="45" height="45"/>&nbsp;&nbsp;
 </p>
-
+ 
 <h3 align="center">🎨 Frontend</h3>
 <p align="center">
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/HTML.svg" alt="HTML5" title="HTML5" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/CSS.svg" alt="CSS3" title="CSS3" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/JavaScript.svg" alt="JavaScript" title="JavaScript" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/React-Light.svg" alt="React" title="React" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/TailwindCSS-Light.svg" alt="Tailwind CSS" title="Tailwind CSS" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="45" height="45"/></a>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/HTML.svg" alt="HTML5" title="HTML5" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/CSS.svg" alt="CSS3" title="CSS3" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/JavaScript.svg" alt="JavaScript" title="JavaScript" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/React-Light.svg" alt="React" title="React" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/TailwindCSS-Light.svg" alt="Tailwind CSS" title="Tailwind CSS" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="45" height="45"/>&nbsp;&nbsp;
 </p>
-
+ 
 <h3 align="center">⚙️ Backend</h3>
 <p align="center">
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/NodeJS-Light.svg" alt="Node.js" title="Node.js" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/PHP-Dark.svg" alt="PHP" title="PHP" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Java-Light.svg" alt="Java" title="Java" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Python-Light.svg" alt="Python" title="Python" width="45" height="45"/></a>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/NodeJS-Light.svg" alt="Node.js" title="Node.js" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/PHP-Dark.svg" alt="PHP" title="PHP" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Java-Light.svg" alt="Java" title="Java" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Python-Light.svg" alt="Python" title="Python" width="45" height="45"/>&nbsp;&nbsp;
 </p>
-
+ 
 <h3 align="center">🗄️ Database</h3>
 <p align="center">
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" title="MySQL" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" title="MongoDB" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"><img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="MS SQL Server" title="MS SQL Server" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle" title="Oracle" width="45" height="45"/></a>&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" title="MySQL" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" title="MongoDB" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="MS SQL Server" title="MS SQL Server" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle" title="Oracle" width="45" height="45"/>&nbsp;&nbsp;
 </p>
-
+ 
 <h3 align="center">🧰 Tools</h3>
 <p align="center">
-  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/VSCode-Light.svg" alt="VS Code" title="VS Code" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://www.jetbrains.com/idea/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Idea-Light.svg" alt="IntelliJ IDEA" title="IntelliJ IDEA" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Arduino.svg" alt="Arduino" title="Arduino" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" title="Git" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" title="GitHub" width="45" height="45"/></a>&nbsp;&nbsp;
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma" title="Figma" width="45" height="45"/></a>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/VSCode-Light.svg" alt="VS Code" title="VS Code" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Idea-Light.svg" alt="IntelliJ IDEA" title="IntelliJ IDEA" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Arduino.svg" alt="Arduino" title="Arduino" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" title="Git" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" title="GitHub" width="45" height="45"/>&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma" title="Figma" width="45" height="45"/>&nbsp;&nbsp;
 </p>
 
 ---
