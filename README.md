@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:003B73,100:00E5FF&height=220&section=header&text=Hi%20%F0%9F%91%8B%2C%20I%27m%20Kenula%20Dulneth&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=UNDERGRADUATE%20FULLSTACK%20SOFTWARE%20ENGINEER&descAlignY=55&descSize=16" alt="header" />
@@ -95,6 +96,9 @@ Focused on building scalable, responsive, user-friendly web applications and exp
   <a href="https://www.jetbrains.com/idea/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Idea-Light.svg" alt="IntelliJ IDEA" title="IntelliJ IDEA" width="45" height="45"/></a>&nbsp;&nbsp;
   <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="45" height="45"/></a>&nbsp;&nbsp;
   <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Arduino.svg" alt="Arduino" title="Arduino" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" title="Git" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" title="GitHub" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma" title="Figma" width="45" height="45"/></a>&nbsp;&nbsp;
 </p>
 
 ---
@@ -103,12 +107,28 @@ Focused on building scalable, responsive, user-friendly web applications and exp
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=kenuladulneth&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kenuladulneth&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<table>
+  <tr>
+    <td align="center">
+      <img height="195" src="https://github-readme-stats.vercel.app/api?username=kenuladulneth&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=050816&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&border_color=003B73&border_radius=12" alt="GitHub stats" />
+    </td>
+    <td align="center">
+      <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kenuladulneth&layout=donut&langs_count=8&bg_color=050816&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&border_color=003B73&border_radius=12" alt="Top languages" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=kenuladulneth&theme=transparent&hide_border=true&background=050816&ring=00E5FF&fire=8A2BE2&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=kenuladulneth&theme=transparent&hide_border=true&background=050816&ring=00E5FF&fire=8A2BE2&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=kenuladulneth&bg_color=050816&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&area_color=003B73&hide_border=true&custom_title=Contribution%20Activity%20Graph" alt="Contribution activity graph" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=kenuladulneth&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" alt="GitHub trophies" />
 
 </div>
 
