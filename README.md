@@ -1,5 +1,4 @@
  
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:003B73,100:00E5FF&height=220&section=header&text=Hi%20%F0%9F%91%8B%2C%20I%27m%20Kenula%20Dulneth&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=UNDERGRADUATE%20FULLSTACK%20SOFTWARE%20ENGINEER&descAlignY=55&descSize=16"/>
@@ -65,9 +64,7 @@ Continuously expanding technical knowledge, improving problem-solving abilities,
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kenuladulneth&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
  
 <br/>
- 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kenuladulnethE&theme=tokyonight&hide_border=true" alt="GitHub streak" />
- 
+
 </div>
 
 <h3 align="center">Languages and Tools:</h3>
