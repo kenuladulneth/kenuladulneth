@@ -107,17 +107,18 @@ Focused on building scalable, responsive, user-friendly web applications and exp
 ## 📊 GitHub Stats
 
 <div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img height="195" src="https://github-stats-extended.vercel.app/api?username=kenuladulneth&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=github&amp;bg_color=050816&amp;title_color=00E5FF&amp;icon_color=00E5FF&amp;text_color=FFFFFF&amp;border_color=003B73&amp;border_radius=12" alt="GitHub stats" />
+      </td>
+      <td align="center">
+        <img height="195" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kenuladulneth&amp;layout=donut&amp;langs_count=8&amp;bg_color=050816&amp;title_color=00E5FF&amp;text_color=FFFFFF&amp;border_color=003B73&amp;border_radius=12" alt="Top languages" />
+      </td>
+    </tr>
+  </table>
+</div>
 
-<table>
-  <tr>
-    <td align="center">
-      <img height="195" src="https://github-readme-stats.vercel.app/api?username=kenuladulneth&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=050816&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&border_color=003B73&border_radius=12" alt="GitHub stats" />
-    </td>
-    <td align="center">
-      <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kenuladulneth&layout=donut&langs_count=8&bg_color=050816&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&border_color=003B73&border_radius=12" alt="Top languages" />
-    </td>
-  </tr>
-</table>
 
 <br/>
 
