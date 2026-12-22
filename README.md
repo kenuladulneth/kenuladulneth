@@ -119,14 +119,12 @@ Focused on building scalable, responsive, user-friendly web applications and exp
   </table>
 </div>
 
-
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=kenuladulneth&theme=transparent&hide_border=true&background=050816&ring=00E5FF&fire=8A2BE2&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
-
-
-
+<div align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=kenuladulneth&amp;theme=transparent&amp;hide_border=false&amp;border=003B73&amp;border_radius=12&amp;background=050816&amp;ring=00E5FF&amp;fire=8A2BE2&amp;currStreakLabel=00E5FF&amp;sideLabels=FFFFFF&amp;dates=AAAAAA&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF" alt="GitHub streak" />
 </div>
+
 
 ---
 
