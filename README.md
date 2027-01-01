@@ -14,7 +14,7 @@
 
 <br/>
 
-<h3 align="center">💻 Undergraduate Fullstack Software Engineer &nbsp;|&nbsp; Aspiring Software 11Developer &nbsp;|&nbsp; Technology Enthusiast</h3>
+<h3 align="center">💻 Undergraduate Fullstack Software Engineer &nbsp;|&nbsp; Aspiring Software Developer &nbsp;|&nbsp; Technology Enthusiast</h3>
 
 <p align="center">
 Passionate about designing, developing, and implementing innovative software solutions.<br/>
