@@ -17,7 +17,7 @@
 <h3 align="center">💻 Undergraduate Fullstack Software Engineer &nbsp;|&nbsp; Aspiring Software Developer &nbsp;|&nbsp; Technology Enthusiast</h3>
 
 <p align="center">
-Passionate about designing, developing, and implementing innovative software solutions44.<br/>
+Passionate about designing, developing, and implementing innovative software solutions.<br/>
 Focused on building scalable, responsive, user-friendly web applications and exploring modern technologies to solve real-world problems.
 </p>
 
